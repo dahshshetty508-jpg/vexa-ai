@@ -1,0 +1,8 @@
+{
+  "name": "OmniNexus AI",
+  "description": "The ultimate all-in-one AI platform combining Gemini's most powerful reasoning, creative generation, and real-time voice capabilities into a single seamless interface.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
